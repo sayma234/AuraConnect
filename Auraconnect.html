@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraConnectt | Unlock Your Potential</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #1e293b;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .btn-login {
+      background: #fbbf24;
+      padding: 8px 16px;
+      border-radius: 6px;
+      color: #1e293b;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(145deg, #6f91c4, #0a0d56);
+      border-radius: 0 0 50px 50px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: #ffffff;
+    }
+
+    .btn-primary {
+      background: #04204d;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #00aeff;
+    }
+
+    /* How It Works */
+    .how {
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .how h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .steps {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .step {
+      background: #1e293b;
+      border-radius: 15px;
+      padding: 30px;
+      width: 250px;
+      transition: transform 0.3s;
+    }
+
+    .step:hover {
+      transform: translateY(-5px);
+    }
+
+    .step h3 {
+      font-size: 1.2rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    /* Featured Skills */
+    .skills {
+      background: #0f172a;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .skills h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .skill-cards {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 25px;
+      width: 220px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .card h4 {
+      font-size: 1rem;
+      margin-bottom: 5px;
+      color: #f1f5f9;
+    }
+
+    .rating {
+      color: #facc15;
+      margin-bottom: 10px;
+    }
+
+    .btn-secondary {
+      background: #38bdf8;
+      padding: 8px 15px;
+      border-radius: 6px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      display: inline-block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #1e293b;
+      color: #94a3b8;
+      font-size: 0.9rem;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .steps,
+      .skill-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">AuraConnectt</div>
+    <nav>
+      <a href="#">How It Works</a>
+      <a href="skill.html">Discover Skills</a>
+      <a href="#">Community</a>
+      <a href="#">Pricing</a>
+    </nav>
+    <a href="#" class="btn-login">Log In / Sign Up</a>
+  </header>
+
+  <section class="hero">
+    <h1>Unlock Your Potential. Share Your Aura.</h1>
+    <p>Connect with experts and learners worldwide to master new skills and share your unique talents.</p>
+    <a href="#" class="btn-primary">Explore Skills</a>
+  </section>
+
+  <section class="how">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Discover & Explore</h3>
+        <p>Find skills across various domains.</p>
+      </div>
+      <div class="step">
+        <h3>2. Connect & Learn</h3>
+        <p>Engage with mentors and peers.</p>
+      </div>
+      <div class="step">
+        <h3>3. Grow & Share</h3>
+        <p>Master new abilities and teach others.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2>Featured Skills</h2>
+    <div class="skill-cards">
+      <div class="card">
+        <img src="https://i.pravatar.cc/80?img=1" alt="Instructor">
+        <h4>Digital Art Mastery</h4>
+        <div class="rating">★★★★★</div>
+      </div>
+
+      <div class="card">
+        <img src="https://i.pravatar.cc/80?img=2" alt="Instructor">
+        <h4>Public Speaking Confidence</h4>
+        <div class="rating">★★★★☆</div>
+      </div>
+
+      <div class="card">
+        <img src="https://i.pravatar.cc/80?img=3" alt="Instructor">
+        <h4>Coding for Beginners</h4>
+        <div class="rating">★★★★★</div>
+      </div>
+
+      <div class="card">
+        <img src="https://i.pravatar.cc/80?img=4" alt="Instructor">
+        <h4>Mindfulness & Meditation</h4>
+        <div class="rating">★★★★★</div>
+        <a href="#" class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 AuraConnectt. All rights reserved.
+  </footer>
+</body>
+</html>
